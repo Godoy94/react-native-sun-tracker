@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Rastreador Solar",
+    "slug": "react-native-sun-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.godoy94.suntracker"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1B33",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.godoy94.suntracker"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "suntracker",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
